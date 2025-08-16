@@ -1,0 +1,153 @@
+/* app/static/css/style.css */
+
+/* --- STYLES GÉNÉRAUX --- */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+main {
+    padding-top: 56px; /* Espace pour la navbar fixée */
+}
+
+
+/* --- STYLES POUR LA PAGE D'ACCUEIL --- */
+
+.hero-section {
+    position: relative;
+    padding: 8rem 0;
+    background-image: linear-gradient(45deg, rgba(13, 110, 253, 0.85), rgba(0, 200, 255, 0.75)), url('../img/sanru.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card .card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.partners-section {
+    background-color: #f8f9fa;
+}
+
+.partners-section img {
+    max-height: 60px;
+    filter: grayscale(100%);
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.partners-section img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+
+/* --- STYLES POUR LA NOUVELLE PAGE DE CONNEXION (MODERNE) --- */
+
+.login-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-image: url('../img/login.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.glass-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    color: white;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.login-logo {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.glass-card h2 {
+    font-weight: 700;
+}
+
+.glass-card .form-floating > label {
+    color: #ccc;
+}
+
+.glass-card .form-control {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.glass-card .form-control:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: none;
+    color: white;
+}
+
+/* Placeholder text color for floating labels */
+.glass-card .form-floating > .form-control:-webkit-autofill,
+.glass-card .form-floating > .form-control:-webkit-autofill:hover,
+.glass-card .form-floating > .form-control:-webkit-autofill:focus {
+  -webkit-text-fill-color: white;
+  -webkit-box-shadow: 0 0 0px 1000px rgba(0,0,0,0.2) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.glass-card .form-check-label, .glass-card a {
+    color: #eee;
+    text-decoration: none;
+}
+
+.glass-card a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.glass-card .btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0dcaf0);
+    border: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-card .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}

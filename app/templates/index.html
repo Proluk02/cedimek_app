@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Section Héro -->
+<div class="hero-section text-center">
+    <div class="container" data-aos="fade-up">
+        <h1 class="display-3">La logistique de la santé, réinventée.</h1>
+        <p class="lead col-lg-8 mx-auto mt-3">Une plateforme intelligente et traçable pour la gestion des médicaments essentiels à Kamina.</p>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mt-5">
+            {% if current_user.is_authenticated %}
+                <a href="#" class="btn btn-light btn-lg px-4 shadow-sm">Accéder à mon tableau de bord</a>
+            {% else %}
+                <a href="{{ url_for('auth.login') }}" class="btn btn-light btn-lg px-4 gap-3 shadow-sm">Démarrer</a>
+                <a href="#" class="btn btn-outline-light btn-lg px-4">Demander une démo</a>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<!-- Section Fonctionnalités -->
+<div class="container px-4 py-5">
+    <h2 class="pb-2 border-bottom text-center" data-aos="fade-up">Une solution complète et intégrée</h2>
+    <p class="text-center text-muted mb-5" data-aos="fade-up" data-aos-delay="100">De la commande à la livraison, chaque étape est maîtrisée.</p>
+
+    <div class="row g-4 py-5 row-cols-1 row-cols-md-3">
+        <!-- Carte 1 : Commandes -->
+        <div class="col" data-aos="fade-up" data-aos-delay="200">
+            <div class="card h-100 feature-card">
+                <img src="{{ url_for('static', filename='img/feature-commandes.jpg') }}" class="card-img-top" alt="Gestion des commandes">
+                <div class="card-body">
+                    <h4 class="card-title text-primary"><i class="bi bi-card-checklist me-2"></i>Gestion des Commandes</h4>
+                    <p class="card-text">Centralisez les demandes, suivez les statuts en temps réel et accélérez les validations grâce à des circuits optimisés.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Carte 2 : Stock -->
+        <div class="col" data-aos="fade-up" data-aos-delay="300">
+            <div class="card h-100 feature-card">
+                <img src="{{ url_for('static', filename='img/feature-stock.jpg') }}" class="card-img-top" alt="Suivi des stocks">
+                <div class="card-body">
+                    <h4 class="card-title text-primary"><i class="bi bi-box-seam me-2"></i>Suivi de Stock Intelligent</h4>
+                    <p class="card-text">Évitez les ruptures avec un suivi en temps réel, des alertes de péremption et des seuils critiques automatisés.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Carte 3 : Rapports -->
+        <div class="col" data-aos="fade-up" data-aos-delay="400">
+            <div class="card h-100 feature-card">
+                <img src="{{ url_for('static', filename='img/feature-rapports.jpg') }}" class="card-img-top" alt="Rapports et analyse">
+                <div class="card-body">
+                    <h4 class="card-title text-primary"><i class="bi bi-bar-chart-line-fill me-2"></i>Rapports & Traçabilité</h4>
+                    <p class="card-text">Prenez des décisions éclairées grâce à des tableaux de bord visuels et assurez une traçabilité totale de chaque médicament.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Section Partenaires (Preuve Sociale) -->
+<div class="partners-section py-5">
+    <div class="container" data-aos="fade-up">
+        <h5 class="text-center text-muted mb-4">Ils soutiennent et collaborent avec la CEDIMEK</h5>
+        <div class="d-flex flex-wrap justify-content-center align-items-center">
+            <!-- NOTE : Remplacez # par les vrais logos de vos partenaires -->
+            <img src="{{ url_for('static', filename='img/oms.png') }}" alt="Logo Partenaire" class="mx-4 my-2">
+            <img src="{{ url_for('static', filename='img/sanru.jpg') }}" alt="Logo Partenaire" class="mx-4 my-2">
+            <img src="{{ url_for('static', filename='img/pnmls.png') }}" alt="Logo Partenaire" class="mx-4 my-2">
+            <img src="{{ url_for('static', filename='img/pnlp.png') }}" alt="Logo Partenaire" class="mx-4 my-2">
+        </div>
+    </div>
+</div>
+
+<!-- Pied de page -->
+<footer class="py-4">
+    <div class="container">
+        <p class="text-center text-muted mb-0">© 2025 CEDIMEK - Conçu pour optimiser la santé publique.</p>
+    </div>
+</footer>
+{% endblock %}

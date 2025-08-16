@@ -1,0 +1,14 @@
+# Environnement virtuel
+venv/
+.venv/
+
+# Fichiers secrets
+.env
+
+# Dossiers de cache Python
+__pycache__/
+*.pyc
+
+# Dossier de l'éditeur
+.idea/
+.vscode/
